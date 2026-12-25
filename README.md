@@ -17,7 +17,7 @@ A brief introduction about who I am, my academic focus, and my goals in technolo
 
 ### Skills & Interests
 - Technical Skills: HTML, CSS, JavaScript, Git & GitHub,Python
-- Interests: Web Development, [Add other areas of interest]
+- Interests: Web Development, sports, Aviation, Aerospace
 
 ###  Projects & Achievements
 - **Aeronautics Hercules (IST Society Website):** A multi-page website built for the Institute of Space Technology's student aerospace society using HTML and CSS. ([Repository](https://github.com/aliyanshahid2007-ctrl/ist-society-website))
@@ -25,9 +25,10 @@ A brief introduction about who I am, my academic focus, and my goals in technolo
 - **ICT Lab — GitHub Desktop:** Version control and GitHub Desktop workflow lab repository. ([Repository](https://github.com/aliyanshahid2007-ctrl/ICT-Lab-GitHubDesktop))
 
 ### Workshops Attended
-- **[Workshop / Seminar Title 1]** — [Organizer / Institution], [Date]
-- **[Workshop / Seminar Title 2]** — [Organizer / Institution], [Date]
-
+- **Rc Car** 
+- **UAV and AI** 
+- **ARDUINO**
+- **PCB Design
 ### Contact Information
 - **GitHub:** [github.com/aliyanshahid2007-ctrl](https://github.com/aliyanshahid2007-ctrl)
 - **Email:** aliyanshahid2007@gmail.com
